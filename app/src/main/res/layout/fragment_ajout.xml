@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ajouter un étudiant"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+    <EditText
+        android:id="@+id/etMatricule"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginTop="12dp"
+        android:hint="Matricule (ex : E2026006)"
+        android:inputType="textCapCharacters"/>
+    <EditText
+        android:id="@+id/etNom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nom"
+        android:inputType="textPersonName"/>
+    <EditText
+        android:id="@+id/etPrenom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Prénom"
+        android:inputType="textPersonName"/>
+    <EditText
+        android:id="@+id/etAnnee"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Année ( 1, 2 ou 3)"
+        android:inputType="number"/>
+    <EditText
+        android:id="@+id/etMoyenne"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Moyenne (ex : 13.5)"
+        android:inputType="numberDecimal"/>
+    <Button
+        android:id="@+id/btnEnregistrer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Enregistrer"
+        />
+    <TextView
+        android:id="@+id/textStatut"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textSize="15sp" />
+</LinearLayout>
+
