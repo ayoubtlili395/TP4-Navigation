@@ -14,6 +14,22 @@
             android:icon="@android:drawable/ic_menu_my_calendar"
             android:title="Mon profil" />
         <item
+            android:id="@+id/nav_ajout"
+            android:icon="@android:drawable/ic_menu_add"
+            android:title="Ajouter" />
+        <item
+            android:id="@+id/nav_liste"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="Liste" />
+        <item
+            android:id="@+id/nav_gestion"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="Modifier / Supprimer" />
+        <item
+            android:id="@+id/nav_firebase"
+            android:icon="@android:drawable/ic_menu_upload"
+            android:title="Firebase" />
+        <item
             android:id="@+id/nav_apropos"
             android:icon="@android:drawable/ic_menu_info_details"
             android:title="À propos" />

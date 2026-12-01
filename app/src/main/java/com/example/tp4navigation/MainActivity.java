@@ -74,7 +74,17 @@ public class MainActivity extends AppCompatActivity {
         afficherFragment(new NotesFragment());
     } else if (id == R.id.nav_parametres) {
         afficherFragment(new ParametresFragment());
-    }
+        }else if (id == R.id.nav_ajout) {
+        afficherFragment(new AjoutFragment());
+    } else if (id == R.id.nav_liste) {
+        afficherFragment(new ListeFragment());
+    } else if (id == R.id.nav_gestion) {
+        afficherFragment(new GestionFragment());
+    } else if (id == R.id.nav_firebase) {
+        afficherFragment(new FirebaseFragment());
+
+        }
+
 
 
         // Le titre de l'élément choisi s'affiche dans la barre d'outils

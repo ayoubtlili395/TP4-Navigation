@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "863193313713",
+    "firebase_url": "https://final-projet-tp5-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "final-projet-tp5",
+    "storage_bucket": "final-projet-tp5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:863193313713:android:f610e47d27db74f0188d90",
+        "android_client_info": {
+          "package_name": "com.example.tp4navigation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_eMGJMAi7cWoNCpUDBgf7PGf7Yf3uj9U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

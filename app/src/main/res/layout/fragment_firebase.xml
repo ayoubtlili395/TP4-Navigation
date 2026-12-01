@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TP 5 · Firebase Realtime Database"
+        android:textColor="#1D4ED8"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textConnexion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Connexion : en attente…"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Message : —"
+        android:textSize="14sp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:columnCount="2">
+
+        <Button
+            android:id="@+id/boutonEcrire"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="2dp"
+            android:text="Écrire l’ensemble"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/boutonLire"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="2dp"
+            android:text="Lire l’ensemble"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/boutonMatricule"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="2dp"
+            android:text="Chercher E2026003"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/boutonNom"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="2dp"
+            android:text="Nom = Trabelsi"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/boutonMoyenne"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="2dp"
+            android:text="Moyenne ≥ 14"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/boutonTop3"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="2dp"
+            android:text="Top 3"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/boutonModifier"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="2dp"
+            android:text="Modifier E2026003"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/boutonSupprimer"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="2dp"
+            android:text="Supprimer E2026004"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/boutonPush"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="2dp"
+            android:text="Ajouter avec push()"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/boutonSupprimer2"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="2dp"
+            android:text="Supprimer 2e année"
+            android:textSize="12sp" />
+    </GridLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etMatricule"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Matricule à chercher"
+            android:inputType="textCapCharacters" />
+
+        <Button
+            android:id="@+id/boutonChercherSaisie"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chercher" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:background="#F3F4F6"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/textResultat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Touchez un bouton pour lancer une opération."
+            android:textColor="#111827"
+            android:textSize="13sp" />
+    </ScrollView>
+
+</LinearLayout>
